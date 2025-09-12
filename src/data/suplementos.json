@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "whey-1kg",
+      "title": "Whey Protein 1kg",
+      "description": "Suero de leche premium, ideal para recuperación y masa muscular.",
+      "price": 699,
+      "image": "/img/whey-1kg.png"
+    },
+    {
+      "id": "creatina-300g",
+      "title": "Creatina Monohidratada 300g",
+      "description": "Mejora fuerza y rendimiento, micronizada.",
+      "price": 399,
+      "image": "/img/creatina-300g.png"
+    },
+    {
+      "id": "bcaa-250g",
+      "title": "BCAA 2:1:1 250g",
+      "description": "Aminoácidos esenciales para evitar catabolismo.",
+      "price": 349,
+      "image": "/img/bcaa-250g.png"
+    }
+  ]
+}

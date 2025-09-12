@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "id": "bebidas",
+      "title": "Bebidas",
+      "description": "Refrescantes y energéticas.",
+      "items": [
+        {
+          "id": "shake-proteina",
+          "title": "Shake de Proteína",
+          "condiments": ["Leche deslactosada light", "Whey protein", "Crema de cacahuate", "Avena"],
+          "price": 85,
+          "image": "/img/bebidas.png"
+        },
+        {
+          "id": "cafe-americano",
+          "title": "Café Americano",
+          "condiments": ["Café orgánico"],
+          "price": 35,
+          "image": "/img/menu/cafe-americano.png"
+        },
+        {
+          "id": "cafe-leche",
+          "title": "Café con Leche",
+          "condiments": ["Café orgánico", "Leche deslactosada"],
+          "price": 45,
+          "image": "/img/menu/cafe-leche.png"
+        }
+      ]
+    },
+    {
+      "id": "ensaladas",
+      "title": "Ensaladas",
+      "description": "Frescas y personalizables.",
+      "items": [
+        {
+          "id": "ensalada-basica",
+          "title": "Básica",
+          "condiments": ["Lechuga chica", "3 toppings", "1 aderezo/vinagreta", "2 proteínas (50g c/u)", "2 crocantes", "Queso parmesano"],
+          "price": 85,
+          "image": "/img/ensaladas.png"
+        },
+        {
+          "id": "ensalada-clasica",
+          "title": "Clásica",
+          "condiments": ["Lechuga mediana", "4 toppings", "1 aderezo/vinagreta", "2 proteínas (50g c/u)", "2 crocantes", "Queso parmesano"],
+          "price": 95,
+          "image": "/img/menu/ensalada-clasica.png"
+        },
+        {
+          "id": "ensalada-grande",
+          "title": "Grande",
+          "condiments": ["Lechuga mediana", "5 toppings", "1 aderezo/vinagreta", "3 proteínas (50g c/u)", "2 crocantes", "Queso parmesano"],
+          "price": 130,
+          "image": "/img/menu/ensalada-grande.png"
+        }
+      ]
+    },
+    {
+      "id": "baguettes",
+      "title": "Baguettes",
+      "description": "Pan integral y rellenos frescos.",
+      "items": [
+        {
+          "id": "baguette-pollo",
+          "title": "Baguette de Pollo",
+          "condiments": ["Pollo", "Lechuga", "Jitomate", "Queso", "Aderezo de la casa"],
+          "price": 70,
+          "image": "/img/menu/baguette-pollo.png"
+        }
+      ]
+    },
+    {
+      "id": "sandwich",
+      "title": "Sándwich",
+      "description": "Clásicos saludables.",
+      "items": [
+        {
+          "id": "sandwich-jamon",
+          "title": "Sándwich de Jamón",
+          "condiments": ["Jamón de pavo", "Queso", "Lechuga", "Mostaza/mayo light"],
+          "price": 55,
+          "image": "/img/menu/sandwich-jamon.png"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Lunch Box",
+      "description": "Completos para eventos.",
+      "items": [
+        {
+          "id": "lunch-clasico",
+          "title": "Lunch Clásico",
+          "condiments": ["Sándwich o baguette", "Ensalada", "Pasta o guarnición", "Postre saludable"],
+          "price": 120,
+          "image": "/img/menu/lunch-clasico.png"
+        }
+      ]
+    }
+  ]
+}

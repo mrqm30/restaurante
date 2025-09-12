@@ -1,0 +1,31 @@
+---
+import "../styles/global.css";  // importa tailwind global
+const { title = "Chepis Lonchería", description = "" } = Astro.props;
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Open Graph básico -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/img/logo_2.png" />
+    <meta name="theme-color" content="#16a34a" />
+  </head>
+  <body class="font-sans">
+    <slot />
+    <!-- Botón flotante WhatsApp (cambia el número) -->
+    <a href="https://wa.me/525559602864" class="whatsapp-fab" aria-label="Pedir por WhatsApp">✆</a>
+  </body>
+</html>
+
